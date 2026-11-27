@@ -14,7 +14,7 @@
 ### 📱 **Meus contatos:**
   📧 gervasiocardoso10@gmail.com
 
- [📄 Currículo](https://drive.google.com/file/d/1djyN0YwofrT1N7l8ZXaWTLj_maaMLLZZ/view?usp=sharing) | [🌐 Portfólio](https://portfolio-av5x.vercel.app/)
+ [📄 Currículo](https://drive.google.com/file/d/1pSfogNkbTWqspDLAjKFgtEvB0foaRpvc/view?usp=sharing) | [🌐 Portfólio](https://www.gervasiocardoso.dev.br/)
 
 ---
 
