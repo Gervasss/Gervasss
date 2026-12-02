@@ -10,7 +10,7 @@ Desenvolvendo soluções digitais que conectam tecnologia, inovação e propósi
 [![Portfolio](https://img.shields.io/badge/Portfólio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.gervasiocardoso.dev.br/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gerv%C3%A1sio-cardoso-6b9654227/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gervasiocardoso10@gmail.com)
-[![Currículo](https://img.shields.io/badge/Currículo-18181B?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1901SkYb2KU9B7FlTpPJM8bKt_1hTW5D_/view?usp=sharing)
+[![Currículo](https://img.shields.io/badge/Currículo-18181B?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1Haw6kinVE9uj6r-fihUnPynv9-QvVR2M/view?usp=sharing)
 
 </div>
 
